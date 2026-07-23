@@ -1,0 +1,19 @@
+
+#Node / pnpm
+node_modules/
+dist/
+.pnpm-store/
+
+#Vite
+apps/web/dist/
+
+#Python / uv 
+.venv/
+__pycache__/
+*.pyc
+
+#Environment
+.env
+
+CLAUDE.md3
+*cl.md

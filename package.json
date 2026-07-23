@@ -1,0 +1,14 @@
+{
+  "name": "dreams-photobooth",
+  "version": "1.0.0",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.15.0",
+      "onFail": "download"
+    }
+  },
+  "type": "module",
+  "private": true
+}
